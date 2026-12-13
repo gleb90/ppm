@@ -1,0 +1,2 @@
+ОШИБКА:  INSERT или UPDATE в таблице "orders" нарушает ограничение внешнего ключа "orders_customer_id_fkey"
+DETAIL:  Ключ (customer_id)=(999999) отсутствует в таблице "customers".

@@ -1,0 +1,5 @@
+categories|6
+customers|10
+order_items|40
+orders|20
+products|30

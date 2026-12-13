@@ -1,0 +1,171 @@
+    product_name     |  price  
+---------------------+---------
+ Pro Speaker 30      | 4610.00
+ Everyday Bottle 29  | 4473.00
+ Classic Notebook 28 | 4336.00
+ Wireless Lamp 27    | 4199.00
+ Compact Keyboard 26 | 4062.00
+(5 rows)
+
+   product_name   
+------------------
+ Wireless Lamp 15
+ Wireless Lamp 21
+ Wireless Lamp 27
+ Wireless Lamp 3
+ Wireless Lamp 9
+(5 rows)
+
+     product_name      |    status     
+-----------------------+---------------
+ Premium Headphones 1  | описание есть
+ Compact Keyboard 2    | описание есть
+ Wireless Lamp 3       | описание есть
+ Classic Notebook 4    | описание есть
+ Everyday Bottle 5     | описание есть
+ Pro Speaker 6         | описание есть
+ Premium Headphones 7  | описание есть
+ Compact Keyboard 8    | описание есть
+ Wireless Lamp 9       | описание есть
+ Classic Notebook 10   | описание есть
+ Everyday Bottle 11    | описание есть
+ Pro Speaker 12        | описание есть
+ Premium Headphones 13 | описание есть
+ Compact Keyboard 14   | описание есть
+ Wireless Lamp 15      | описание есть
+ Classic Notebook 16   | описание есть
+ Everyday Bottle 17    | описание есть
+ Pro Speaker 18        | описание есть
+ Premium Headphones 19 | описание есть
+ Compact Keyboard 20   | описание есть
+ Wireless Lamp 21      | описание есть
+ Classic Notebook 22   | описание есть
+ Everyday Bottle 23    | описание есть
+ Pro Speaker 24        | описание есть
+ Premium Headphones 25 | описание есть
+ Compact Keyboard 26   | описание есть
+ Wireless Lamp 27      | описание есть
+ Classic Notebook 28   | описание есть
+ Everyday Bottle 29    | описание есть
+ Pro Speaker 30        | описания нет
+(30 rows)
+
+ order_id |    customer    |     product_name      | category_name | quantity | unit_price | line_total 
+----------+----------------+-----------------------+---------------+----------+------------+------------
+        1 | Amina Sadykova | Compact Keyboard 2    | Books         |        3 |     774.00 |    2322.00
+        1 | Amina Sadykova | Wireless Lamp 3       | Home          |        4 |     911.00 |    3644.00
+        2 | Timur Nurgali  | Classic Notebook 4    | Sports        |        4 |    1048.00 |    4192.00
+        2 | Timur Nurgali  | Everyday Bottle 5     | Office        |        1 |    1185.00 |    1185.00
+        3 | Dana Kim       | Pro Speaker 6         | Toys          |        1 |    1322.00 |    1322.00
+        3 | Dana Kim       | Premium Headphones 7  | Electronics   |        2 |    1459.00 |    2918.00
+        4 | Arman Omarov   | Compact Keyboard 8    | Books         |        2 |    1596.00 |    3192.00
+        4 | Arman Omarov   | Wireless Lamp 9       | Home          |        3 |    1733.00 |    5199.00
+        5 | Aliya Bek      | Classic Notebook 10   | Sports        |        3 |    1870.00 |    5610.00
+        5 | Aliya Bek      | Everyday Bottle 11    | Office        |        4 |    2007.00 |    8028.00
+        6 | Miras Suleimen | Pro Speaker 12        | Toys          |        4 |    2144.00 |    8576.00
+        6 | Miras Suleimen | Premium Headphones 13 | Electronics   |        1 |    2281.00 |    2281.00
+        7 | Sara Lee       | Compact Keyboard 14   | Books         |        1 |    2418.00 |    2418.00
+        7 | Sara Lee       | Wireless Lamp 15      | Home          |        2 |    2555.00 |    5110.00
+        8 | Nurlan Aitov   | Classic Notebook 16   | Sports        |        2 |    2692.00 |    5384.00
+        8 | Nurlan Aitov   | Everyday Bottle 17    | Office        |        3 |    2829.00 |    8487.00
+        9 | Madina Kassym  | Pro Speaker 18        | Toys          |        3 |    2966.00 |    8898.00
+        9 | Madina Kassym  | Premium Headphones 19 | Electronics   |        4 |    3103.00 |   12412.00
+       10 | Amina Sadykova | Compact Keyboard 20   | Books         |        4 |    3240.00 |   12960.00
+       10 | Amina Sadykova | Wireless Lamp 21      | Home          |        1 |    3377.00 |    3377.00
+(20 rows)
+
+ customer_id | first_name | last_name 
+-------------+------------+-----------
+          10 | Test       | NoOrders
+(1 row)
+
+ customer_id |    customer    | order_count | total_spent | average_order 
+-------------+----------------+-------------+-------------+---------------
+           4 | Arman Omarov   |           2 |    37373.00 |      18686.50
+           5 | Aliya Bek      |           2 |    35455.00 |      17727.50
+           9 | Madina Kassym  |           2 |    28057.00 |      14028.50
+           1 | Amina Sadykova |           3 |    27365.00 |       9121.67
+           2 | Timur Nurgali  |           3 |    25954.00 |       8651.33
+           3 | Dana Kim       |           2 |    23591.00 |      11795.50
+           8 | Nurlan Aitov   |           2 |    21755.00 |      10877.50
+           6 | Miras Suleimen |           2 |    16741.00 |       8370.50
+           7 | Sara Lee       |           2 |    11809.00 |       5904.50
+          10 | Test NoOrders  |           0 |        0.00 |          0.00
+(10 rows)
+
+ customer_id |    customer    | order_count 
+-------------+----------------+-------------
+           2 | Timur Nurgali  |           3
+           1 | Amina Sadykova |           3
+           9 | Madina Kassym  |           2
+           7 | Sara Lee       |           2
+           3 | Dana Kim       |           2
+           5 | Aliya Bek      |           2
+           4 | Arman Omarov   |           2
+           8 | Nurlan Aitov   |           2
+           6 | Miras Suleimen |           2
+(9 rows)
+
+     product_name      |  price  
+-----------------------+---------
+ Pro Speaker 30        | 4610.00
+ Everyday Bottle 29    | 4473.00
+ Classic Notebook 28   | 4336.00
+ Wireless Lamp 27      | 4199.00
+ Compact Keyboard 26   | 4062.00
+ Premium Headphones 25 | 3925.00
+ Pro Speaker 24        | 3788.00
+ Everyday Bottle 23    | 3651.00
+ Classic Notebook 22   | 3514.00
+ Wireless Lamp 21      | 3377.00
+ Compact Keyboard 20   | 3240.00
+ Premium Headphones 19 | 3103.00
+ Pro Speaker 18        | 2966.00
+ Everyday Bottle 17    | 2829.00
+ Classic Notebook 16   | 2692.00
+(15 rows)
+
+ category_name | revenue  
+---------------+----------
+ Sports        | 42928.00
+ Home          | 40325.00
+ Office        | 40236.00
+ Toys          | 36270.00
+ Books         | 36222.00
+ Electronics   | 32119.00
+(6 rows)
+
+ category_name |     product_name      |  price  | price_rank 
+---------------+-----------------------+---------+------------
+ Books         | Compact Keyboard 26   | 4062.00 |          1
+ Books         | Compact Keyboard 20   | 3240.00 |          2
+ Books         | Compact Keyboard 14   | 2418.00 |          3
+ Books         | Compact Keyboard 8    | 1596.00 |          4
+ Books         | Compact Keyboard 2    |  774.00 |          5
+ Electronics   | Premium Headphones 25 | 3925.00 |          1
+ Electronics   | Premium Headphones 19 | 3103.00 |          2
+ Electronics   | Premium Headphones 13 | 2281.00 |          3
+ Electronics   | Premium Headphones 7  | 1459.00 |          4
+ Electronics   | Premium Headphones 1  |  637.00 |          5
+ Home          | Wireless Lamp 27      | 4199.00 |          1
+ Home          | Wireless Lamp 21      | 3377.00 |          2
+ Home          | Wireless Lamp 15      | 2555.00 |          3
+ Home          | Wireless Lamp 9       | 1733.00 |          4
+ Home          | Wireless Lamp 3       |  911.00 |          5
+ Office        | Everyday Bottle 29    | 4473.00 |          1
+ Office        | Everyday Bottle 23    | 3651.00 |          2
+ Office        | Everyday Bottle 17    | 2829.00 |          3
+ Office        | Everyday Bottle 11    | 2007.00 |          4
+ Office        | Everyday Bottle 5     | 1185.00 |          5
+ Sports        | Classic Notebook 28   | 4336.00 |          1
+ Sports        | Classic Notebook 22   | 3514.00 |          2
+ Sports        | Classic Notebook 16   | 2692.00 |          3
+ Sports        | Classic Notebook 10   | 1870.00 |          4
+ Sports        | Classic Notebook 4    | 1048.00 |          5
+ Toys          | Pro Speaker 30        | 4610.00 |          1
+ Toys          | Pro Speaker 24        | 3788.00 |          2
+ Toys          | Pro Speaker 18        | 2966.00 |          3
+ Toys          | Pro Speaker 12        | 2144.00 |          4
+ Toys          | Pro Speaker 6         | 1322.00 |          5
+(30 rows)
+

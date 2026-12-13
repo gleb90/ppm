@@ -1,0 +1,32 @@
+INSERT 0 20000
+INSERT 0 20000
+ANALYZE
+                                                                                 QUERY PLAN                                                                                 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Seq Scan on orders  (cost=0.00..538.35 rows=160 width=25) (actual time=0.639..1.048 rows=160.00 loops=1)
+   Filter: ((order_date >= '2024-01-10 00:00:00'::timestamp without time zone) AND (order_date < '2024-01-11 00:00:00'::timestamp without time zone) AND (customer_id = 7))
+   Rows Removed by Filter: 19860
+   Buffers: shared hit=188
+ Planning:
+   Buffers: shared hit=26
+ Planning Time: 1.328 ms
+ Execution Time: 1.063 ms
+(8 rows)
+
+CREATE INDEX
+CREATE INDEX
+ANALYZE
+                                                                        QUERY PLAN                                                                        
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using idx_orders_order_date on orders  (cost=0.29..78.46 rows=160 width=25) (actual time=0.044..0.226 rows=160.00 loops=1)
+   Index Cond: ((order_date >= '2024-01-10 00:00:00'::timestamp without time zone) AND (order_date < '2024-01-11 00:00:00'::timestamp without time zone))
+   Filter: (customer_id = 7)
+   Rows Removed by Filter: 1280
+   Index Searches: 1
+   Buffers: shared hit=14 read=6
+ Planning:
+   Buffers: shared hit=14 read=2
+ Planning Time: 0.176 ms
+ Execution Time: 0.241 ms
+(10 rows)
+

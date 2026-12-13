@@ -1,0 +1,33 @@
+BEGIN
+ order_id | status 
+----------+--------
+        1 | new
+(1 row)
+
+INSERT 0 1
+UPDATE 1
+DELETE 1
+ order_id | status 
+----------+--------
+        1 | paid
+(1 row)
+
+ROLLBACK
+ order_id | status 
+----------+--------
+        1 | new
+(1 row)
+
+ temporary_orders 
+------------------
+                0
+(1 row)
+
+BEGIN
+UPDATE 1
+COMMIT
+ customer_id |    phone     
+-------------+--------------
+           1 | +77010000999
+(1 row)
+
